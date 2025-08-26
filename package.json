@@ -1,0 +1,13 @@
+{
+  "name": "inventory-spec",
+  "version": "1.0.0",
+  "description": "Streamlit-based inventory management system with MySQL backend",
+  "main": "main.py",
+  "scripts": {
+    "start": "streamlit run main.py",
+    "install": "pip install -r requirements.txt"
+  },
+  "dependencies": {
+    "python": "^3.8.0"
+  }
+}
